@@ -22,4 +22,8 @@ export class PageActions {
     public async gotoURL(url: string, description = "target URL"): Promise<void> {
         await this.page.goto(url);
     }
+
+    public async waitForLoadState(state: 'load' | 'domcontentloaded' | 'networkidle' = 'load'): Promise<void> {
+        await this.page.waitForLoadState(state);
+    }
 }

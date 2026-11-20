@@ -1,14 +1,15 @@
-import type { Browser, BrowserContext, Page } from '@playwright/test';
+import type { PageActions } from '../helper/actions/PageActions.js';
+import { HomePage } from '../pages/HomePage.js';
+import { LoginPage } from '../pages/LoginPage.js';
 
 export interface PageFixtureType {
-    browser: Browser;
-    context: BrowserContext;
-    page: Page;
+    loginPage: LoginPage;
+    homePage: HomePage;
 }
-// shared fixture reference
-export let pageFixture: PageFixtureType | undefined;
 
-//Intialize or update the fixture
-export function setPageFixture(fixture: PageFixtureType): void {
-    pageFixture = fixture;
+export function createPageFixtures(actions: PageActions): PageFixtureType {
+    return {
+        loginPage: new LoginPage(actions),
+        homePage: new HomePage(actions),
+    };
 }

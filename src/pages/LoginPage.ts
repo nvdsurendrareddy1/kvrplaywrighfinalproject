@@ -1,20 +1,15 @@
-import { UIActions } from "../actions/UIActions.js";
 import type { PageActions } from "../helper/actions/PageActions.js";
+import { BasePage } from "./BasePage.js";
 import { LoginPageLocators } from "./locators/LoginPageLocators.js";
 import { AppRoutes } from '../support/constants/AppRoutes.js';
 
-export class LoginPage {
-
-    private readonly uiActions: UIActions;
-    private readonly pageActions: PageActions;
-
-    constructor(actions: PageActions) {
-        this.uiActions = new UIActions(actions.getPage());
-        this.pageActions = actions;
-    }
+export class LoginPage extends BasePage {
+    /* constructor(actions: PageActions) {
+         super(actions);
+     }*/
 
     public async navigateToLogin(): Promise<void> {
-        this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
+        await this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
     }
 
     public async enterEmail(email: string): Promise<void> {
