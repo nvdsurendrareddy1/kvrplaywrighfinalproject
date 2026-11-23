@@ -1,7 +1,7 @@
 import type { PageActions } from '../helper/actions/PageActions.js';
 import { AppRoutes } from '../support/constants/AppRoutes.js';
 import { BasePage } from './BasePage.js';
-import { HomePageLocators } from './locators/HomePageLocatos.js';
+import { HomePageLocators } from '../locators/HomePageLocatos.js';
 
 export class HomePage extends BasePage {
     /*  constructor(actions: PageActions) {

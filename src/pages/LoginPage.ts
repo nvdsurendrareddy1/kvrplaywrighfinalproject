@@ -1,6 +1,6 @@
 import type { PageActions } from "../helper/actions/PageActions.js";
 import { BasePage } from "./BasePage.js";
-import { LoginPageLocators } from "./locators/LoginPageLocators.js";
+import { LoginPageLocators } from "../locators/LoginPageLocators.js";
 import { AppRoutes } from '../support/constants/AppRoutes.js';
 
 export class LoginPage extends BasePage {
