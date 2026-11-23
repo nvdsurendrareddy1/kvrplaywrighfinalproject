@@ -3,6 +3,7 @@
 
 import type { Locator } from '@playwright/test';
 import { PageActions } from '../helper/actions/PageActions.js';
+import { LocatorFactory } from '../locatorFactory/LocatorFactory.js';
 
 export class UIActions {
   constructor(private readonly actions: PageActions) { }
@@ -12,7 +13,31 @@ export class UIActions {
   }
 
   public getLocator(selector: string, description?: string): Locator {
-    return this.actions.getPage().locator(selector);
+    return LocatorFactory.getLocator(this.actions.getPage(), selector);
+  }
+
+  public getLocatorByTestId(testId: string | RegExp, attributeName?: string): Locator {
+    return LocatorFactory.getLocatorByTestId(this.actions.getPage(), testId, attributeName);
+  }
+
+  public getLocatorByText(text: string | RegExp): Locator {
+    return LocatorFactory.getLocatorByText(this.actions.getPage(), text);
+  }
+
+  public getLocatorByLabel(text: string | RegExp): Locator {
+    return LocatorFactory.getLocatorByLabel(this.actions.getPage(), text);
+  }
+
+  public getLocatorByPlaceholder(text: string | RegExp): Locator {
+    return LocatorFactory.getLocatorByPlaceholder(this.actions.getPage(), text);
+  }
+
+  public getLocatorByTitle(text: string | RegExp): Locator {
+    return LocatorFactory.getLocatorByTitle(this.actions.getPage(), text);
+  }
+
+  public getLocatorByAltText(text: string | RegExp): Locator {
+    return LocatorFactory.getLocatorByAltText(this.actions.getPage(), text);
   }
 
   public async click(selector: string): Promise<void> {

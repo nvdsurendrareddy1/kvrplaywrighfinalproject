@@ -1,6 +1,7 @@
 import type { PageActions } from '../helper/actions/PageActions.js';
 import { UIActions } from '../actions/UIActions.js';
 import { ExpectUtils } from '../assertions/ExpectUtils.js';
+import { AssertUtils } from '../assertions/AssertUtils.js';
 import * as allure from 'allure-js-commons';
 import { ContentType } from 'allure-js-commons';
 
@@ -8,11 +9,13 @@ export abstract class BasePage {
     protected readonly pageActions: PageActions;
     protected readonly uiActions: UIActions;
     protected readonly expectUtils: ExpectUtils;
+    protected readonly assertUtils: AssertUtils;
 
     constructor(protected actions: PageActions) {
         this.pageActions = actions;
         this.uiActions = new UIActions(actions);
         this.expectUtils = new ExpectUtils(actions);
+        this.assertUtils = new AssertUtils();
     }
 
     /**
