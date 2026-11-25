@@ -1,4 +1,40 @@
-export { test, expect } from '../customFixtures/PageFixture.js';
+import { test as base } from '@playwright/test';
+import { PageActions } from '../helper/actions/PageActions.js';
+import { AssertUtils } from '../assertions/AssertUtils.js';
+import { ExpectUtils } from '../assertions/ExpectUtils.js';
+import { LoginPage } from '../pages/LoginPage.js';
+import { WaitUtils } from '../waits/WaitUtils.js';
+
+type CustomFixtures = {
+    pageActions: PageActions;
+    assertUtils: AssertUtils;
+    expectUtils: ExpectUtils;
+    loginPage: LoginPage;
+    waitUtils: WaitUtils;
+};
+
+export const test = base.extend<CustomFixtures>({
+    pageActions: async ({ page, context }, use) => {
+        await use(new PageActions(page, context));
+    },
+    assertUtils: async ({ }, use) => {
+        await use(new AssertUtils());
+    },
+    expectUtils: async ({ pageActions }, use) => {
+        await use(new ExpectUtils(pageActions));
+    },
+    loginPage: async ({ pageActions }, use) => {
+        await use(new LoginPage(pageActions));
+    },
+    waitUtils: async ({ pageActions }, use) => {
+        await use(new WaitUtils(pageActions));
+    },
+});
+
+export { expect } from '@playwright/test';
+
+
+//export { test, expect } from '../customFixtures/PageFixture.js';
 
 
 

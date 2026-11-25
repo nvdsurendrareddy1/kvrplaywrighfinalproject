@@ -6,11 +6,13 @@
   "scripts": {
     "clean:allure": "node -e \"fs.rmSync('allure-results',{recursive:true,force:true});fs.rmSync('allure-report',{recursive:true,force:true})\"",
     "test:qa": "npm run clean:allure && cross-env ENV=qa playwright test",
+    "test:valid-login": "cross-env ENV=qa playwright test tests/specs/ValidLogin.spec.ts --headed",
     "test:smoke": "npm run clean:allure && cross-env ENV=qa playwright test --grep @smoke",
     "report:generate": "npx allure generate allure-results -o allure-report",
     "report:open": "npx allure open allure-report",
     "report:serve": "npx allure serve allure-results",
-    "test:report": "npx playwright test && npx allure generate allure-results -o allure-report && npx allure open allure-report"
+    "test:report": "npx playwright test && npx allure generate allure-results -o allure-report && npx allure open allure-report",
+    "test": "npx playwright test"
   },
   "keywords": [],
   "type": "module",
@@ -22,7 +24,8 @@
     "allure-playwright": "^3.15.0",
     "cross-env": "^10.1.0",
     "dotenv": "^18.0.10",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "winston": "^3.19.0"
   },
   "directories": {
     "test": "tests"

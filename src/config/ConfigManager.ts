@@ -4,7 +4,7 @@ export class ConfigManager {
     }
 
     static isHeadless(): boolean {
-        return process.env.HEADLESS !== 'false'
+        return process.env.HEADLESS !== 'true'
     }
 
     static getBrowser(): 'chromium' | 'firefox' | 'webkit' {
@@ -12,6 +12,6 @@ export class ConfigManager {
     }
 
     static getWorkers(): number {
-        return Number(process.env.WORKERS) || 2;
+        return Number(process.env.WORKERS) || 1;
     }
 }

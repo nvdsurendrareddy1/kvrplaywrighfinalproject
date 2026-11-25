@@ -148,17 +148,6 @@ export class ExpectUtils {
         ).toBeGreaterThan(expectedCount);
     }
 
-    /*// Verify that the locator matches at least a specified number of elements
-    public async expectElementCountToBeGreaterThan(
-      locator: Locator,
-      expectedCount: number,
-      message = 'Expected element count was not greater than the specified value'
-    ): Promise<void> {
-      await expect(locator, message).toHaveCount(expectedCount, {
-        timeout: 5000
-      });
-    }*/
-
     // Verify that the locator must have greater than zero
     public async expectAtLeastOneElementToExist(
         locator: Locator,
@@ -178,6 +167,41 @@ export class ExpectUtils {
         await expect(locator).not.toHaveCount(0);
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*// Verify that the locator matches at least a specified number of elements
+public async expectElementCountToBeGreaterThan(
+  locator: Locator,
+  expectedCount: number,
+  message = 'Expected element count was not greater than the specified value'
+): Promise<void> {
+  await expect(locator, message).toHaveCount(expectedCount, {
+    timeout: 5000
+  });
+}*/
+
+
+
+
+
 
 
 /*import type { Locator } from '@playwright/test';

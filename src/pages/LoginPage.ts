@@ -9,18 +9,22 @@ export class LoginPage extends BasePage {
      }*/
 
     public async navigateToLogin(): Promise<void> {
+        this.log.info('URL Entered and lead to Login Page')
         await this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
     }
 
     public async enterEmail(email: string): Promise<void> {
+        this.log.info(`Attempting login for user: ${email}`);
         await this.uiActions.fill(LoginPageLocators.EMAIL_INPUT, email);
     }
 
     public async enterPassword(password: string): Promise<void> {
+        this.log.info(`Attempting login for user: ${password}`);
         await this.uiActions.fill(LoginPageLocators.PASSWORD_INPUT, password);
     }
 
     public async clickLogin(): Promise<void> {
+        this.log.info('Login submitted successfully');
         await this.uiActions.click(LoginPageLocators.LOGIN_BUTTON);
     }
 

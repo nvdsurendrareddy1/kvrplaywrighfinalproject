@@ -4,18 +4,23 @@ import { ExpectUtils } from '../assertions/ExpectUtils.js';
 import { AssertUtils } from '../assertions/AssertUtils.js';
 import * as allure from 'allure-js-commons';
 import { ContentType } from 'allure-js-commons';
+import { Logger } from 'winston';
+import { createLogger } from '../utils/logger.js';
+
 
 export abstract class BasePage {
     protected readonly pageActions: PageActions;
     protected readonly uiActions: UIActions;
     protected readonly expectUtils: ExpectUtils;
     protected readonly assertUtils: AssertUtils;
+    protected readonly log: Logger;
 
-    constructor(protected actions: PageActions) {
+    constructor(protected actions: PageActions, scope: string) {
         this.pageActions = actions;
         this.uiActions = new UIActions(actions);
         this.expectUtils = new ExpectUtils(actions);
         this.assertUtils = new AssertUtils();
+        this.log = createLogger(scope);
     }
 
     /**
