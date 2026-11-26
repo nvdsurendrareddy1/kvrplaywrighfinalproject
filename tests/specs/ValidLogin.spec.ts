@@ -1,4 +1,4 @@
-import { expect, test } from '../../src/config/PageSetup.js';
+import { test, expect } from '../../src/customFixtures/PageFixture.js';
 import { LoginTestData } from '../../src/test-data/LoginTestData.js';
 import { LoginPageLocators } from '../../src/locators/LoginPageLocators.js';
 
@@ -12,7 +12,7 @@ test.describe('Login Validation @auth @regression', () => {
         const headingLocator = page.locator(LoginPageLocators.MY_ACCOUNT_HEADING);
         await expect(headingLocator, 'My Account heading should be visible').toBeVisible();
         await expect(headingLocator).toHaveText('My Account');
-        await expect(page).toHaveURL(/.*acunt/);
+        await expect(page).toHaveURL(/.*accnt/);
 
         // 2. Additional Playwright assertions
         const currentUrl = page.url();

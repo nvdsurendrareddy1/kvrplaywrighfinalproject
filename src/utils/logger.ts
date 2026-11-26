@@ -1,10 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 import winston from 'winston';
-import { SetupConstants } from '../../support/constants/SetupConstants';
+import { SetupConstants } from '../support/constants/SetupConstants.js';
 import type { TransformableInfo } from 'logform';
 
-const logDir = SetupConstants.LOG_FOLDER_PATH || 'logs';
+const logDir = SetupConstants.LOG_FOLDER_PATH || 'test-results/logs';
 if (!fs.existsSync(logDir)) {
     fs.mkdirSync(logDir, { recursive: true });
 }

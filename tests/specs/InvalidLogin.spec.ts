@@ -1,4 +1,4 @@
-import { test } from "../../src/config/PageSetup.js"
+import { test, expect } from '../../src/customFixtures/PageFixture.js';
 import { LoginTestData } from '../../src/test-data/LoginTestData.js';
 import { LoginPageLocators } from '../../src/locators/LoginPageLocators.js';
 

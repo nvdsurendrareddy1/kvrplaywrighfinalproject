@@ -8,8 +8,9 @@
     "test:qa": "npm run clean:allure && cross-env ENV=qa playwright test",
     "test:valid-login": "cross-env ENV=qa playwright test tests/specs/ValidLogin.spec.ts --headed",
     "test:smoke": "npm run clean:allure && cross-env ENV=qa playwright test --grep @smoke",
-    "report:generate": "npx allure generate allure-results -o allure-report",
+    "report:generate": "npx allure generate allure-results -o allure-report --clean",
     "report:open": "npx allure open allure-report",
+    "report": "npm run report:generate && npm run report:open",
     "report:serve": "npx allure serve allure-results",
     "test:report": "npx playwright test && npx allure generate allure-results -o allure-report && npx allure open allure-report",
     "test": "npx playwright test"

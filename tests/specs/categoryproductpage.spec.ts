@@ -1,4 +1,4 @@
-import { test } from '../../src/config/PageSetup.js';
+import { test, expect } from '../../src/customFixtures/PageFixture.js';
 
 test.describe('Product Browsing', () => {
 
