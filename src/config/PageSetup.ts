@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { test as base } from '@playwright/test';
 import { PageActions } from '../helper/actions/PageActions.js';
 import { AssertUtils } from '../assertions/AssertUtils.js';
@@ -144,6 +145,12 @@ export { expect } from '@playwright/test';
 /*import { test as base } from "@playwright/test";
 import { PageActions } from '../helper/actions/PageActions.js';
 import { createPageFixtures, type PageFixtureType } from '../customFixtures/PageFixture.js';
+=======
+// CustomFixture
+import { test as base } from "@playwright/test";
+import { PageActions } from '../helper/actions/PageActions.js';
+import { createPageFixtures, type PageFixtureType } from '../CustomFixtures/PageFixture.js';
+>>>>>>> branch
 
 //Define all custom framework fixtures
 
@@ -166,6 +173,7 @@ export const test = base.extend<FrameworkFixtures>({
     },
     homePage: async ({ pageObjects }, use) => {
         await use(pageObjects.homePage);
+<<<<<<< HEAD
     },
     addAddressPage: async ({ pageObjects }, use) => {
         await use(pageObjects.addAddressPage);
@@ -203,3 +211,9 @@ export const test = base.extend<FrameworkFixtures>({
 });
 
 export { expect } from "@playwright/test";*/
+=======
+    },
+});
+
+export { expect } from "@playwright/test";
+>>>>>>> branch
