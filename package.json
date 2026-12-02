@@ -3,12 +3,25 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "clean:allure": "node -e \"fs.rmSync('allure-results',{recursive:true,force:true});fs.rmSync('allure-report',{recursive:true,force:true})\"",
+    "test:qa": "npm run clean:allure && cross-env ENV=qa playwright test",
+    "test:valid-login": "cross-env ENV=qa playwright test tests/specs/ValidLogin.spec.ts --headed",
+    "test:smoke": "npm run clean:allure && cross-env ENV=qa playwright test --grep @smoke",
+    "report:generate": "npx allure generate allure-results -o allure-report --clean",
+    "report:open": "npx allure open allure-report",
+    "report": "npm run report:generate && npm run report:open",
+    "report:serve": "npx allure serve allure-results",
+    "test:report": "npx playwright test && npx allure generate allure-results -o allure-report && npx allure open allure-report",
+    "test": "npx playwright test"
+  },
   "keywords": [],
   "type": "module",
   "devDependencies": {
     "@playwright/test": "^1.64.1",
     "@types/node": "^26.6.6",
+    "allure": "^3.33.0",
+    "allure-playwright": "^3.15.0",
     "typescript": "^7.0.2"
   },
   "dependencies": {
