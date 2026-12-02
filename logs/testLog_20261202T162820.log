@@ -1,0 +1,23 @@
+2026-12-02 16:28:20 [INFO]: -- Start Test: Customer Address Management > should navigate to address book and add a new address
+2026-12-02 16:28:20 [INFO]: [LoginPage] URL Entered and lead to Login Page
+2026-12-02 16:28:24 [INFO]: [LoginPage] Attempting login for user: testingtestig@gmail.com
+2026-12-02 16:28:24 [INFO]: [LoginPage] Attempting login for user: testing
+2026-12-02 16:28:24 [INFO]: [LoginPage] Login submitted successfully
+2026-12-02 16:28:30 [ERROR]: Error: My Account heading is not displayed
+
+[2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+Locator: locator('//h2[normalize-space()="My Account"]')
+Expected substring: [32m"My Account"[39m
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - My Account heading is not displayed locator('//h2[normalize-space()="My Account"]') with timeout 5000ms[22m
+[2m  - waiting for locator('//h2[normalize-space()="My Account"]')[22m
+
+    at ExpectUtils.expectElementToContainText (E:\KVR Projects\KVR_Playwright_FinalProject\src\assertions\ExpectUtils.ts:39:40)
+    at MyAccountPage.verifyAccountHeading (E:\KVR Projects\KVR_Playwright_FinalProject\src\pages\MyAccountPage.ts:29:28)
+    at E:\KVR Projects\KVR_Playwright_FinalProject\tests\specs\customer-address.spec.ts:30:25
+2026-12-02 16:28:30 [INFO]: -- End Test: Customer Address Management > should navigate to address book and add a new address
+2026-12-02 16:28:30 [INFO]: ============================================================

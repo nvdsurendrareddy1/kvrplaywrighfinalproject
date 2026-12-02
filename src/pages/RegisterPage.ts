@@ -17,14 +17,16 @@ export class RegisterPage extends BasePage {
 
   public async enterFirstName(firstName: string): Promise<void> {
 
+    this.log.info("first name entered");
     await this.uiActions.fill(
       RegisterPageLocators.FIRST_NAME,
       firstName
+
     );
   }
 
   public async enterLastName(lastName: string): Promise<void> {
-
+    this.log.info("last name entered");
     await this.uiActions.fill(
       RegisterPageLocators.LAST_NAME,
       lastName
@@ -32,7 +34,7 @@ export class RegisterPage extends BasePage {
   }
 
   public async enterEmail(email: string): Promise<void> {
-
+    this.log.info("email entered");
     await this.uiActions.fill(
       RegisterPageLocators.EMAIL,
       email
@@ -40,7 +42,7 @@ export class RegisterPage extends BasePage {
   }
 
   public async enterTelephone(telephone: string): Promise<void> {
-
+    this.log.info("telephone entered");
     await this.uiActions.fill(
       RegisterPageLocators.TELEPHONE,
       telephone
@@ -48,7 +50,7 @@ export class RegisterPage extends BasePage {
   }
 
   public async enterPassword(password: string): Promise<void> {
-
+    this.log.info("password entered");
     await this.uiActions.fill(
       RegisterPageLocators.PASSWORD,
       password
@@ -56,7 +58,7 @@ export class RegisterPage extends BasePage {
   }
 
   public async confirmPassword(password: string): Promise<void> {
-
+    this.log.info(" confirm password entered");
     await this.uiActions.fill(
       RegisterPageLocators.CONFIRM_PASSWORD,
       password
@@ -64,7 +66,7 @@ export class RegisterPage extends BasePage {
   }
 
   public async clickContinue(): Promise<void> {
-
+    this.log.info("Login button clicked");
     await this.uiActions.click(
       RegisterPageLocators.CONTINUE_BUTTON
     );

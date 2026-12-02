@@ -1,7 +1,0 @@
-2026-11-25 18:40:10 [INFO]: -- Start Test: Customer Address Management > should navigate to address book and add a new address
-2026-11-25 18:40:10 [INFO]: [LoginPage] URL Entered and lead to Login Page
-2026-11-25 18:40:11 [INFO]: [LoginPage] Attempting login for user: testingtesting@gmail.com
-2026-11-25 18:40:11 [INFO]: [LoginPage] Attempting login for user: testing
-2026-11-25 18:40:11 [INFO]: [LoginPage] Login submitted successfully
-2026-11-25 18:40:15 [INFO]: -- End Test: Customer Address Management > should navigate to address book and add a new address
-2026-11-25 18:40:15 [INFO]: ----------------------------------------------------------------------

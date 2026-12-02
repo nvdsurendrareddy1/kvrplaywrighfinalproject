@@ -1,8 +1,0 @@
-2026-11-25 18:23:32 [INFO]: -- Start Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
-2026-11-25 18:23:33 [ERROR]: Error: Function not implemented.
-    at createLogger (E:\KVR Projects\KVR_Playwright_FinalProject\src\pages\BasePage.ts:60:11)
-    at BasePage (E:\KVR Projects\KVR_Playwright_FinalProject\src\pages\BasePage.ts:22:20)
-    at LoginPage (E:\KVR Projects\KVR_Playwright_FinalProject\src\pages\LoginPage.ts:6:8)
-    at Object.loginPage (E:\KVR Projects\KVR_Playwright_FinalProject\src\config\PageSetup.ts:43:19)
-2026-11-25 18:23:33 [INFO]: -- End Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
-2026-11-25 18:23:33 [INFO]: ----------------------------------------------------------------------

@@ -1,7 +1,0 @@
-2026-11-25 18:40:21 [INFO]: -- Start Test: Login Validation @auth @regression > Should display My Account Page for valid credentials
-2026-11-25 18:40:21 [INFO]: [LoginPage] URL Entered and lead to Login Page
-2026-11-25 18:40:22 [INFO]: [LoginPage] Attempting login for user: testingtesting@gmail.com
-2026-11-25 18:40:22 [INFO]: [LoginPage] Attempting login for user: testing
-2026-11-25 18:40:22 [INFO]: [LoginPage] Login submitted successfully
-2026-11-25 18:40:23 [INFO]: -- End Test: Login Validation @auth @regression > Should display My Account Page for valid credentials
-2026-11-25 18:40:23 [INFO]: ----------------------------------------------------------------------

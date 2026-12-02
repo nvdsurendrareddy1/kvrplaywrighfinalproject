@@ -2,7 +2,7 @@ import { userInfo } from 'node:os'
 
 export class LoginTestData {
     static readonly VALID_USER = {
-        username: 'testingtestig@gmail.com',
+        username: 'testingtesting@gmail.com',
         password: 'testing'
     }
 

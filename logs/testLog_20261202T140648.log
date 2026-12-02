@@ -1,0 +1,31 @@
+2026-12-02 14:06:48 [INFO]: -- Start Test: Example Domain Tests > home page loads correctly
+2026-12-02 14:06:49 [INFO]: [HomePage] Logo is diplaying
+2026-12-02 14:06:49 [INFO]: [HomePage] QA fox Logo is diplaying
+2026-12-02 14:06:50 [INFO]: -- End Test: Example Domain Tests > home page loads correctly
+2026-12-02 14:06:50 [INFO]: ============================================================
+2026-12-02 14:06:50 [INFO]: -- Start Test: Login Validation > Should show my account page for valid credentials
+2026-12-02 14:06:50 [INFO]: Home Page opened
+2026-12-02 14:06:51 [INFO]: [HomePage] Logo is diplaying
+2026-12-02 14:06:51 [INFO]: [HomePage] QA fox Logo is diplaying
+2026-12-02 14:06:51 [INFO]: -- End Test: Login Validation > Should show my account page for valid credentials
+2026-12-02 14:06:51 [INFO]: ============================================================
+2026-12-02 14:06:51 [INFO]: -- Start Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
+2026-12-02 14:06:51 [INFO]: [LoginPage] URL Entered and lead to Login Page
+2026-12-02 14:06:52 [INFO]: [LoginPage] Attempting login for user: abcd@gmail.com
+2026-12-02 14:06:52 [INFO]: [LoginPage] Attempting login for user: abcd
+2026-12-02 14:06:52 [INFO]: [LoginPage] Login submitted successfully
+2026-12-02 14:06:54 [INFO]: -- End Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
+2026-12-02 14:06:54 [INFO]: ============================================================
+2026-12-02 14:06:54 [INFO]: -- Start Test: Login Validation @auth @regression > Should display My Account Page for valid credentials
+2026-12-02 14:06:54 [INFO]: [LoginPage] URL Entered and lead to Login Page
+2026-12-02 14:06:55 [INFO]: [LoginPage] Attempting login for user: testingtestig@gmail.com
+2026-12-02 14:06:55 [INFO]: [LoginPage] Attempting login for user: testing
+2026-12-02 14:06:55 [INFO]: [LoginPage] Login submitted successfully
+2026-12-02 14:07:06 [ERROR]: TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('//h2[normalize-space()="My Account"]') to be visible[22m
+
+    at WaitUtils.waitForVisible (E:\KVR Projects\KVR_Playwright_FinalProject\src\waits\WaitUtils.ts:14:19)
+    at E:\KVR Projects\KVR_Playwright_FinalProject\tests\specs\ValidLogin.spec.ts:9:25
+2026-12-02 14:07:06 [INFO]: -- End Test: Login Validation @auth @regression > Should display My Account Page for valid credentials
+2026-12-02 14:07:06 [INFO]: ============================================================

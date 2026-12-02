@@ -1,0 +1,14 @@
+2026-12-02 16:31:23 [INFO]: -- Start Test: Customer Address Management > should navigate to address book and add a new address
+2026-12-02 16:31:23 [INFO]: [LoginPage] URL Entered and lead to Login Page
+2026-12-02 16:31:24 [INFO]: [LoginPage] Attempting login for user: address-book-automation@example.com
+2026-12-02 16:31:24 [INFO]: [LoginPage] Attempting login for user: AddressTest123!
+2026-12-02 16:31:24 [INFO]: [LoginPage] Login submitted successfully
+2026-12-02 16:31:26 [INFO]: [RegisterPage] first name entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage] last name entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage] email entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage] telephone entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage] password entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage]  confirm password entered
+2026-12-02 16:31:26 [INFO]: [RegisterPage] Login button clicked
+2026-12-02 16:31:31 [INFO]: -- End Test: Customer Address Management > should navigate to address book and add a new address
+2026-12-02 16:31:31 [INFO]: ============================================================

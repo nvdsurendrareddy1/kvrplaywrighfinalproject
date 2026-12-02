@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // src/pages/BasePage.ts
 import type { PageActions } from '../helper/actions/PageActions.js';
 import { UIActions } from '../actions/UIActions.js';
@@ -95,28 +94,15 @@ export abstract class BasePage {
 import { UIActions } from '../actions/UIActions.js';
 import { ExpectUtils } from '../assertions/ExpectUtils.js';
 import * as allure from 'allure-js-commons';
-=======
-import { PageActions } from '../helper/actions/PageActions.js';
-import { UIActions } from '../actions/UIActions.js';
-import { ExpectUtils } from '../assertions/ExpectUtils.js';
->>>>>>> branch
 
 export abstract class BasePage {
     protected readonly pageActions: PageActions;
     protected readonly uiActions: UIActions;
     protected readonly expectUtils: ExpectUtils;
 
-<<<<<<< HEAD
     constructor(protected actions: PageActions) {
-=======
-    constructor(actions: PageActions) {
->>>>>>> branch
         this.pageActions = actions;
         this.uiActions = new UIActions(actions);
         this.expectUtils = new ExpectUtils(actions);
     }
-<<<<<<< HEAD
 }*/
-=======
-}
->>>>>>> branch

@@ -1,4 +1,0 @@
-[2026-11-25 14:58:19] [INFO] [undefined]: URL Entered and lead to Login Page
-[2026-11-25 14:58:20] [INFO] [undefined]: Attempting login for user: abcd@gmail.com
-[2026-11-25 14:58:20] [INFO] [undefined]: Password enterd successfully
-[2026-11-25 14:58:20] [INFO] [undefined]: Login submitted successfully

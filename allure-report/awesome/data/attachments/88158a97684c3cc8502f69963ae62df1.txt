@@ -1,0 +1,5 @@
+2026-12-02 14:05:10 [INFO]: -- Start Test: Example Domain Tests > home page loads correctly
+2026-12-02 14:05:12 [INFO]: [HomePage] Logo is diplaying
+2026-12-02 14:05:12 [INFO]: [HomePage] QA fox Logo is diplaying
+2026-12-02 14:05:12 [INFO]: -- End Test: Example Domain Tests > home page loads correctly
+2026-12-02 14:05:12 [INFO]: ============================================================
