@@ -6,11 +6,7 @@ export class LocatorFactory {
     return typeof input === 'string' ? page.locator(input) : input;
   }
 
-  public static getLocatorByTestId(
-    page: Page,
-    testId: string | RegExp,
-    attributeName?: string
-  ): Locator {
+  public static getLocatorByTestId(page: Page, testId: string | RegExp, attributeName?: string): Locator {
     if (attributeName) {
       selectors.setTestIdAttribute(attributeName);
     }
