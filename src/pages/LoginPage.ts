@@ -2,16 +2,10 @@ import { UIActions } from "../actions/UIActions.js";
 import type { PageActions } from "../helper/actions/PageActions.js";
 import { LoginPageLocators } from "./locators/LoginPageLocators.js";
 import { AppRoutes } from '../support/constants/AppRoutes.js';
+import { BasePage } from './BasePage.js';
 
-export class LoginPage {
+export class LoginPage extends BasePage {
 
-    private readonly uiActions: UIActions;
-    private readonly pageActions: PageActions;
-
-    constructor(actions: PageActions) {
-        this.uiActions = new UIActions(actions.getPage());
-        this.pageActions = actions;
-    }
 
     public async navigateToLogin(): Promise<void> {
         this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
