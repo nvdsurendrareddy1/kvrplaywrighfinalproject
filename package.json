@@ -21,6 +21,17 @@
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
     "allure": "^3.33.0",
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> branch
+    "allure-playwright": "^3.15.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+=======
     "allure-js-commons": "^3.15.0",
     "allure-playwright": "^3.15.0",
     "cross-env": "^10.1.0",
@@ -39,4 +50,5 @@
     "url": "https://github.com/nvdsurendrareddy1/kvrplaywrighfinalproject/issues"
   },
   "homepage": "https://github.com/nvdsurendrareddy1/kvrplaywrighfinalproject#readme"
+>>>>>>> c7175bcd37a1b92e069e5d4af2d74a68bf7effbf
 }

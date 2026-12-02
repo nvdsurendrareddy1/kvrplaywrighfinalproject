@@ -2,11 +2,16 @@ import type { PageActions } from "../helper/actions/PageActions.js";
 import { BasePage } from "./BasePage.js";
 import { LoginPageLocators } from "../locators/LoginPageLocators.js";
 import { AppRoutes } from '../support/constants/AppRoutes.js';
+import { BasePage } from './BasePage.js';
 
 export class LoginPage extends BasePage {
+<<<<<<< HEAD
     /* constructor(actions: PageActions) {
          super(actions);
      }*/
+=======
+
+>>>>>>> branch
 
     public async navigateToLogin(): Promise<void> {
         this.log.info('URL Entered and lead to Login Page')

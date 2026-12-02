@@ -123,4 +123,8 @@ export class PageActions {
     public async waitForLoadState(state: 'load' | 'domcontentloaded' | 'networkidle' = 'load'): Promise<void> {
         await this.page.waitForLoadState(state);
     }
+<<<<<<< HEAD
 }*/
+=======
+}
+>>>>>>> branch

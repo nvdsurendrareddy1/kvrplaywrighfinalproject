@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 {"id":"e8fd102e08fe297efea557af4ea853a5.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"specs/InvalidLogin.spec.ts › Login Validation › Should show error message for invalid credentials","name":"Should show error message for invalid credentials","status":"passed","testResultsByEnv":{"default":"4a9943fce3079140b6dbe8946df7e8b6"}}
+=======
+{"id":"e8fd102e08fe297efea557af4ea853a5.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"specs/InvalidLogin.spec.ts › Login Validation › Should show error message for invalid credentials","name":"Should show error message for invalid credentials","status":"passed","testResultsByEnv":{"default":"13befcc7e8b1b5f0b3f14811dbe5e2d2"}}
+>>>>>>> branch

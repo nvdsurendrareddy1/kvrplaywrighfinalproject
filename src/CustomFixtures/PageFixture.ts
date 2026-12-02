@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { test as base, expect } from '@playwright/test';
 
 import { PageActions } from '../helper/actions/PageActions.js';
@@ -232,10 +233,16 @@ import { MyAccountPage } from '../pages/MyAccountPage.js';
 import { ProductPage } from '../pages/ProductPage.js';
 import { RegisterPage } from '../pages/RegisterPage.js';
 import { SearchPage } from '../pages/SearchPage.js';
+=======
+import type { PageActions } from '../helper/actions/PageActions.js';
+import { HomePage } from '../pages/HomePage.js';
+import { LoginPage } from '../pages/LoginPage.js';
+>>>>>>> branch
 
 export interface PageFixtureType {
     loginPage: LoginPage;
     homePage: HomePage;
+<<<<<<< HEAD
     addAddressPage: AddAddressPage;
     addressBookPage: AddressBookPage;
     categoryPage: CategoryPage;
@@ -247,12 +254,15 @@ export interface PageFixtureType {
     productPage: ProductPage;
     registerPage: RegisterPage;
     searchPage: SearchPage;
+=======
+>>>>>>> branch
 }
 
 export function createPageFixtures(actions: PageActions): PageFixtureType {
     return {
         loginPage: new LoginPage(actions),
         homePage: new HomePage(actions),
+<<<<<<< HEAD
         addAddressPage: new AddAddressPage(actions),
         addressBookPage: new AddressBookPage(actions),
         categoryPage: new CategoryPage(actions),
@@ -266,3 +276,7 @@ export function createPageFixtures(actions: PageActions): PageFixtureType {
         searchPage: new SearchPage(actions),
     };
 }*/
+=======
+    };
+}
+>>>>>>> branch

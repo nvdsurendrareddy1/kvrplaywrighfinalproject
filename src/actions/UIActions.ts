@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Generic File
 // No Hardcode values
 
@@ -6,10 +7,18 @@ import { PageActions } from '../helper/actions/PageActions.js';
 import { LocatorFactory } from '../locatorFactory/LocatorFactory.js';
 
 export class UIActions {
+=======
+import type { Page, Locator } from "@playwright/test";
+import { PageActions } from '../helper/actions/PageActions.js';
+
+export class UIActions {
+
+>>>>>>> branch
   constructor(private readonly actions: PageActions) { }
 
   public async navigateTo(url: string): Promise<void> {
     await this.actions.gotoURL(url);
+<<<<<<< HEAD
   }
 
   public getLocator(selector: string, description?: string): Locator {
@@ -101,28 +110,35 @@ export class UIActions {
 
   public async navigateTo(url: string): Promise<void> {
     await this.page.goto(url, { waitUntil: 'load' });
+=======
+>>>>>>> branch
   }
 
-  public async getLocator(selector: string, description?: string): Promise<Locator> {
-    return this.page.locator(selector);
+  public getLocator(selector: string, description?: string): Locator {
+    return this.actions.getPage().locator(selector);
   }
 
   public async click(selector: string): Promise<void> {
-    const locator = await this.getLocator(selector);
+    const locator = this.getLocator(selector);
     await locator.click();
   }
 
   public async fill(selector: string, value: string): Promise<void> {
-    const locator = await this.getLocator(selector);
+    const locator = this.getLocator(selector);
     await locator.fill(value);
   }
 
   public async getText(selector: string): Promise<string> {
+<<<<<<< HEAD
     const locator = await this.getLocator(selector);
+=======
+    const locator = this.getLocator(selector);
+>>>>>>> branch
     return await locator.textContent() || '';
   }
 
   public async selectOption(selector: string, value: string): Promise<void> {
+<<<<<<< HEAD
     (await this.getLocator(selector)).selectOption(value);
   }
 
@@ -134,3 +150,18 @@ export class UIActions {
     (await this.getLocator(selector)).uncheck();
   }
 }*/
+=======
+    (this.getLocator(selector)).selectOption(value);
+  }
+
+  public async check(selector: string): Promise<void> {
+    (this.getLocator(selector)).check();
+  }
+
+  public async uncheck(selector: string): Promise<void> {
+    (this.getLocator(selector)).uncheck();
+  }
+
+
+}
+>>>>>>> branch
