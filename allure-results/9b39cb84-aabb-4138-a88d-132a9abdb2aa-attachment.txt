@@ -1,0 +1,3 @@
+2026-12-02 10:52:42 [INFO]: -- Start Test: Product Browsing > should navigate to a category and view a product
+2026-12-02 10:52:47 [INFO]: -- End Test: Product Browsing > should navigate to a category and view a product
+2026-12-02 10:52:47 [INFO]: ----------------------------------------------------------------------

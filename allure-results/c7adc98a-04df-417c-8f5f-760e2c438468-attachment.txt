@@ -1,0 +1,3 @@
+2026-12-02 10:52:51 [INFO]: -- Start Test: Example Domain Tests > home page loads correctly
+2026-12-02 10:52:53 [INFO]: -- End Test: Example Domain Tests > home page loads correctly
+2026-12-02 10:52:53 [INFO]: ----------------------------------------------------------------------
