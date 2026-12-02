@@ -1,0 +1,3 @@
+2026-11-25 18:40:16 [INFO]: -- Start Test: Login Validation > Should show my account page for valid credentials
+2026-11-25 18:40:18 [INFO]: -- End Test: Login Validation > Should show my account page for valid credentials
+2026-11-25 18:40:18 [INFO]: ----------------------------------------------------------------------

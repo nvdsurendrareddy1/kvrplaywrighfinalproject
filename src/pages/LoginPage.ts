@@ -1,31 +1,30 @@
-import { UIActions } from "../actions/UIActions.js";
 import type { PageActions } from "../helper/actions/PageActions.js";
-import { LoginPageLocators } from "./locators/LoginPageLocators.js";
+import { BasePage } from "./BasePage.js";
+import { LoginPageLocators } from "../locators/LoginPageLocators.js";
 import { AppRoutes } from '../support/constants/AppRoutes.js';
 
-export class LoginPage {
-
-    private readonly uiActions: UIActions;
-    private readonly pageActions: PageActions;
-
-    constructor(actions: PageActions) {
-        this.uiActions = new UIActions(actions.getPage());
-        this.pageActions = actions;
-    }
+export class LoginPage extends BasePage {
+    /* constructor(actions: PageActions) {
+         super(actions);
+     }*/
 
     public async navigateToLogin(): Promise<void> {
-        this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
+        this.log.info('URL Entered and lead to Login Page')
+        await this.pageActions.gotoURL(AppRoutes.LOGIN, 'Login Page');
     }
 
     public async enterEmail(email: string): Promise<void> {
+        this.log.info(`Attempting login for user: ${email}`);
         await this.uiActions.fill(LoginPageLocators.EMAIL_INPUT, email);
     }
 
     public async enterPassword(password: string): Promise<void> {
+        this.log.info(`Attempting login for user: ${password}`);
         await this.uiActions.fill(LoginPageLocators.PASSWORD_INPUT, password);
     }
 
     public async clickLogin(): Promise<void> {
+        this.log.info('Login submitted successfully');
         await this.uiActions.click(LoginPageLocators.LOGIN_BUTTON);
     }
 

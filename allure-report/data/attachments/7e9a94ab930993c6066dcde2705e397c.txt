@@ -1,0 +1,7 @@
+2026-11-25 18:26:36 [INFO]: -- Start Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
+2026-11-25 18:26:36 [INFO]: [LoginPage] URL Entered and lead to Login Page
+2026-11-25 18:26:40 [INFO]: [LoginPage] Attempting login for user: abcd@gmail.com
+2026-11-25 18:26:40 [INFO]: [LoginPage] Attempting login for user: abcd
+2026-11-25 18:26:40 [INFO]: [LoginPage] Login submitted successfully
+2026-11-25 18:26:42 [INFO]: -- End Test: Login Validation with Invalid Credentials > Should show error message for invalid credentials
+2026-11-25 18:26:42 [INFO]: ----------------------------------------------------------------------
