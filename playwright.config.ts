@@ -1,4 +1,4 @@
-import type { defineConfig, devices } from '@playwright/test';
+import { defineConfig, devices } from '@playwright/test';
 import * as dotenv from 'dotenv';
 import * as os from 'node:os';
 
@@ -12,7 +12,6 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  workers: process.env.CI ? 1 : 1,
 
   //forbidOnly: !!process.env.CI,
   /* Retry on CI only */
@@ -29,7 +28,7 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     // Make sure this is set and includes http:// or https://
-    baseURL: 'https://tutorialsninja.com/demo/',
+    baseURL: process.env.BASE_URL || 'https://tutorialsninja.com/demo/',
     headless: false,
     //viewport: null,
     viewport: { width: 1920, height: 1080 },
@@ -84,17 +83,6 @@ export default defineConfig({
     // },
   ],
 
-  use: {
-    baseURL: process.env.BASE_URL || 'https://tutorialsninja.com/demo/',
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
-    trace: 'retain-on-failure',
-  },
-
-  projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
-    // { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
-  ],
 });
 
 
